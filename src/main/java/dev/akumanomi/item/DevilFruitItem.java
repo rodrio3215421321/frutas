@@ -25,7 +25,7 @@ public class DevilFruitItem extends Item {
     public InteractionResult use(Level level, Player player, InteractionHand hand) {
         if (ModAttachments.hasFruit(player)) {
             if (!level.isClientSide()) {
-                player.displayClientMessage(Component.translatable("message.akumanomi.already_has_fruit"), true);
+                player.sendSystemMessage(Component.translatable("message.akumanomi.already_has_fruit"));
             }
             return InteractionResult.FAIL;
         }
@@ -36,8 +36,8 @@ public class DevilFruitItem extends Item {
     public ItemStack finishUsingItem(ItemStack stack, Level level, LivingEntity entity) {
         if (!level.isClientSide() && entity instanceof Player player) {
             ModAttachments.setFruit(player, fruit);
-            player.displayClientMessage(
-                    Component.translatable("message.akumanomi.fruit_eaten", Component.translatable(fruit.translationKey())), true);
+            player.sendSystemMessage(
+                    Component.translatable("message.akumanomi.fruit_eaten", Component.translatable(fruit.translationKey())));
         }
         return super.finishUsingItem(stack, level, entity);
     }
