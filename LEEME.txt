@@ -1,0 +1,6 @@
+1) Descomprime este zip.
+2) Sube TODO el contenido al repositorio de GitHub (Add file > Upload files).
+   La carpeta .github es oculta: si no aparece en el repo despues de subir,
+   crea el archivo a mano en GitHub (Add file > Create new file) con el nombre
+   .github/workflows/build.yml y pega el contenido de ese archivo.
+3) Pestana Actions -> espera el check verde -> descarga el artefacto "akumanomi-jar".

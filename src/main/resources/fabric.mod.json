@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "akumanomi",
+  "version": "${version}",
+  "name": "Akuma no Mi",
+  "description": "Frutas del Diablo inspiradas en One Piece.",
+  "authors": ["TuNombre"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.akumanomi.AkumaNoMi"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

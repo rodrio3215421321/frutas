@@ -1,0 +1,16 @@
+{
+  "item.akumanomi.mera_mera_no_mi": "Mera Mera no Mi",
+  "item.akumanomi.gomu_gomu_no_mi": "Gomu Gomu no Mi",
+  "item.akumanomi.hie_hie_no_mi": "Hie Hie no Mi",
+  "item.akumanomi.goro_goro_no_mi": "Goro Goro no Mi",
+  "item.akumanomi.ope_ope_no_mi": "Ope Ope no Mi",
+
+  "fruit.akumanomi.mera_mera_no_mi": "Mera Mera (Fuego)",
+  "fruit.akumanomi.gomu_gomu_no_mi": "Gomu Gomu (Goma)",
+  "fruit.akumanomi.hie_hie_no_mi": "Hie Hie (Hielo)",
+  "fruit.akumanomi.goro_goro_no_mi": "Goro Goro (Rayo)",
+  "fruit.akumanomi.ope_ope_no_mi": "Ope Ope (Cirugía)",
+
+  "message.akumanomi.fruit_eaten": "Has obtenido el poder de la %s",
+  "message.akumanomi.already_has_fruit": "Tu cuerpo ya rechaza otra Fruta del Diablo"
+}
